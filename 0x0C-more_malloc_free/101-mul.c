@@ -4,7 +4,7 @@
 /**
  * Author: Omotosho Abdullah Abiodun
  * Program: WinMingle Community C Training
- * Description: Function that creates an array of integer.
+ * Description: Program that multiplies two positive numbers.
  */
 unsigned int get_length(char *s)
 {
