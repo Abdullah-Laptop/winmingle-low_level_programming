@@ -18,7 +18,7 @@ int int_index(int *array, int size, int (*cmp)(int))
                 break;
         }
 
-        if(i < size)
+        if (i < size)
             return (i);
     }
 
