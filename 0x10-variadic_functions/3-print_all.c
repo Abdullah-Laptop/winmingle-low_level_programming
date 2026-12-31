@@ -20,7 +20,7 @@ static void print_string(const char *str, int *printed)
     print_separator(printed);
 
     if (str == NULL)
-        printf("nil");
+        printf("(nil)");
 
     else 
         printf("%s", str);
